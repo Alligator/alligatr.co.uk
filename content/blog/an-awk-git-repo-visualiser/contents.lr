@@ -36,7 +36,7 @@ I store a type (`blob` or `tree`) and a path for each file in the repo. In anoth
 ]
 ```
 
-But AWK only has one collection type, the associative array. [POSIX AWK](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/awk.html) doesn't support nested arrays either. Unless I want to reply on GNU AWK (I don't), I can't do this:
+But AWK only has one collection type, the associative array. [POSIX AWK](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/awk.html) doesn't support nested arrays either. Unless I want to rely on GNU AWK (I don't), I can't do this:
 
 ```awk
 files[i]["type"] = type
@@ -52,7 +52,7 @@ files[i,"path"] = path
 
 <aside>
   <p>
-    There are lots of different AWKs. BSD-derived systems including macOS come with nawk, also known as the One True AWK as it's maintained by Brian Kernighan (the K in AWK) and others.
+    There are lots of different AWKs. BSD-derived systems including macOS come with nawk, also known as the One True AWK as it's maintained by Brian Kernighan (one of the original authors and the K in AWK) and others.
   </p>
   <p>
   GNU AWK (or gawk) is also common and, as you'd expect from the FSF, has many, many, <em>many</em> extra features.
